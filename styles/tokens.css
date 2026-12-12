@@ -1,0 +1,16 @@
+/* Single design-token file. Original palette: deep navy + steel + one amber accent. Not derived from any third-party site. */
+:root{
+  --font: Inter,"Segoe UI","Noto Sans","Noto Sans Arabic","Noto Sans Display",system-ui,-apple-system,Arial,sans-serif;
+  --mono: ui-monospace,"SF Mono",Consolas,monospace;
+  --bg:#F4F6F9; --surface:#FFFFFF; --surface-2:#EEF1F6; --line:#DDE3EC; --ink:#0F1B2D; --ink-2:#4A5A72; --ink-3:#7A889D;
+  --brand:#1F3A5F; --brand-ink:#FFFFFF; --accent:#C97A00; --accent-soft:#FFF3DC;
+  --ok:#1E7F4F; --ok-soft:#E3F4EA; --warn:#A15C00; --warn-soft:#FFF0D6; --bad:#B3261E; --bad-soft:#FBE6E4; --info:#25598F; --info-soft:#E3EEF9;
+  --t-high:#1E7F4F; --t-medium:#25598F; --t-low:#7A889D; --t-below:#B7C0CE;
+  --r:8px; --r-sm:5px; --sp:8px; --shadow:0 1px 2px rgba(15,27,45,.06),0 4px 14px rgba(15,27,45,.05);
+  --fs-xs:12px; --fs-sm:13px; --fs:14px; --fs-lg:18px; --fs-xl:26px; --row:44px; --sidebar:224px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0C1522; --surface:#121E2F; --surface-2:#182740; --line:#243652; --ink:#E8EDF5; --ink-2:#A9B6C9; --ink-3:#76859B;
+  --brand:#5C8DCB; --brand-ink:#0C1522; --accent:#F0A63A; --accent-soft:#33260F;
+  --ok:#4CC08A; --ok-soft:#12301F; --warn:#F0A63A; --warn-soft:#33260F; --bad:#F2766E; --bad-soft:#3A1816; --info:#7DB2EC; --info-soft:#14283F;
+  --t-high:#4CC08A; --t-medium:#7DB2EC; --t-low:#76859B; --t-below:#3A4B66; --shadow:none}}

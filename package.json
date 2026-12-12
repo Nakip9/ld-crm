@@ -1,0 +1,33 @@
+{
+ "name": "ld-export-crm",
+ "private": true,
+ "version": "0.1.0",
+ "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "start:prod": "tsx scripts/seed.ts --if-empty && next start -H 0.0.0.0 -p ${PORT:-3000}",
+  "backup": "tsx scripts/backup.ts",
+  "seed": "tsx scripts/seed.ts",
+  "test": "vitest run",
+  "vercel-build": "CRM_DB=data/crm.db tsx scripts/seed.ts --if-empty && next build"
+ },
+ "dependencies": {
+  "better-sqlite3": "^11.5.0",
+  "csv-parse": "^7.0.3",
+  "next": "^16.5.1",
+  "react": "^19.0.0",
+  "react-dom": "^19.0.0"
+ },
+ "devDependencies": {
+  "@types/better-sqlite3": "^7.6.11",
+  "@types/node": "^22.0.0",
+  "@types/react": "^19.0.0",
+  "@types/react-dom": "^19.0.0",
+  "tsx": "^4.19.0",
+  "typescript": "^5.6.0",
+  "vitest": "^5.1.2"
+ },
+ "engines": {
+  "node": "22.x"
+ }
+}

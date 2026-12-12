@@ -1,0 +1,10 @@
+services:
+  crm:
+    build: .
+    ports: ["3000:3000"]
+    env_file: .env
+    environment: { CRM_DB: /app/storage/crm.db }
+    volumes: ["crm-data:/app/storage"]
+    restart: unless-stopped
+volumes:
+  crm-data:
